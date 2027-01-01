@@ -68,14 +68,14 @@ INSERT INTO team_members (
   'Co-Founder & Partner',
   'hawwashahira@aureuslaw.mv',
   NULL,
-  'Uza. Hawwa Shahira has experience working within the Maldivian legal and regulatory sector, including investigative, compliance, and advisory work within government institutions. Her practice focuses on legal research, dispute resolution support, regulatory matters, and client advisory services.',
+  'Hawwa Shahira is an Attorney-at-Law committed to providing principled, client-focused legal services. Her approach combines analytical thinking, professional integrity and a strong commitment to justice in addressing complex legal matters. She is dedicated to protecting clients'' rights and delivering practical, reliable and effective legal solutions. Her areas of practice include human rights law, family law, civil and contract law, land law, aviation law and criminal law.',
   ARRAY[
     'Bachelor of Shariah and Law (Hons), Maldives National University'
   ],
   ARRAY['Bar Council of the Maldives (2023)'],
   ARRAY['Dhivehi', 'English'],
   NULL,
-  '/images/team/corporate-corrected/hawwa-shahira.png',
+  NULL,
   TRUE,
   TRUE,
   TRUE,
